@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            width: 100%;
+            height: 100%;
+
+        }
+        .container{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center ;
+            gap: 1rem;
+        }
+        
+        .keyDetails{
+
+            padding: 1rem;
+            height: 10rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            border: .2rem solid black;
+            background-color: rgb(124, 19, 50);
+            
+        }
+        .tagging{
+            display: flex;
+            justify-content: space-around  ;
+            gap: 1rem;
+            color: #fff;
+        }
+        
+        .key-box{
+            display: flex;
+            gap: 1rem;
+
+        }
+
+        .key{
+            text-align: center;
+            width: 10rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            background-color: #fff;
+            padding: 1rem;
+        }
+        .keyCode{
+            text-align: center;
+            width: 10rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            background-color: #fff;
+            padding: 1rem;
+        }
+
+
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <h1>Key Founder</h1>  
+        <div class="keyDetails">
+            
+            <div class="tagging">
+                <h2>Key</h2>
+                <h2>KeyCode</h2>
+            </div>
+            <div class="key-box">
+                <div id="key" class="key">K</div>
+                <div id="keyCode" class="keyCode">KC</div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
